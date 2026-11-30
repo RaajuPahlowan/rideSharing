@@ -24,4 +24,4 @@ iOS Uber Clone with Swift &amp; Firebase
 pod install
 ```
 
-4. Open the xcworkspace file with the latest version of Xcode
+4. Open the xcworkspace file with the latest Xcode version.
